@@ -1,6 +1,6 @@
 {
   "schema": "carsim_fullcar_steer40_range_progress_v1",
-  "updated_at": "2026-12-08T21:25:57+00:00",
+  "updated_at": "2026-12-08T21:34:38+00:00",
   "scope": "assigned_inclusive_job_id_range",
   "shard_name": "steer40_1201_1350",
   "start_id": 1201,
@@ -8,11 +8,11 @@
   "global_total": 1350,
   "extension_total": 150,
   "total": 150,
-  "completed": 140,
-  "completed_in_range": 140,
+  "completed": 141,
+  "completed_in_range": 141,
   "failed": 0,
-  "pending": 10,
-  "progress": "140/150",
+  "pending": 9,
+  "progress": "141/150",
   "completed_job_ids": [
     1201,
     1202,
@@ -153,7 +153,8 @@
     1337,
     1338,
     1339,
-    1340
+    1340,
+    1341
   ],
   "wear_progress": [
     {
@@ -190,10 +191,10 @@
     },
     {
       "wear_case_id": 5,
-      "completed_in_range": 20,
+      "completed_in_range": 21,
       "total_in_range": 30,
       "full_wear_total": 30,
-      "progress": "20/30",
+      "progress": "21/30",
       "failed": 0
     }
   ],
