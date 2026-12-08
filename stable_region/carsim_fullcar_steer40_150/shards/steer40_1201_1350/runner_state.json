@@ -11,8 +11,8 @@
   "end_id": 1350,
   "shard_name": "steer40_1201_1350",
   "scope": "assigned_inclusive_job_id_range",
-  "active_job_id": 1273,
-  "newly_completed": 73,
+  "active_job_id": 1274,
+  "newly_completed": 74,
   "command": [
     "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
     "stable_region/code_steer40/run_steer40_batch.py",
@@ -40,13 +40,13 @@
   "environment_lifetime_guaranteed": false,
   "batch_signature": "890ffd6d76cd7a12d2db310e0cb1891b67ae92e7caa8859f7048b5454ada3732",
   "resumed": 0,
-  "last_heartbeat_at": "2026-12-08T17:49:06+00:00",
-  "completed": 73,
-  "completed_in_range": 73,
-  "progress_text": "73/150",
+  "last_heartbeat_at": "2026-12-08T17:49:13+00:00",
+  "completed": 74,
+  "completed_in_range": 74,
+  "progress_text": "74/150",
   "ignored_out_of_range_priority_ids": [],
   "attempt": 1,
-  "condition_id": 13,
+  "condition_id": 14,
   "wear_case_id": 3,
   "active_command": [
     "/workspace/work/octave-runtime/run-in-env.sh",
@@ -56,13 +56,13 @@
     "--no-site-file",
     "--no-history",
     "--eval",
-    "addpath('/workspace/work/suspension_pro'); addpath('/workspace/work/suspension_pro/stable_region/code_steer40'); run_steer40_batch_case(1273);"
+    "addpath('/workspace/work/suspension_pro'); addpath('/workspace/work/suspension_pro/stable_region/code_steer40'); run_steer40_batch_case(1274);"
   ],
-  "active_log": "shards/steer40_1201_1350/logs/case_1273.log",
+  "active_log": "shards/steer40_1201_1350/logs/case_1274.log",
   "child_pid": null,
-  "last_completed_job_id": 1273,
-  "last_publish_at": "2026-12-08T17:46:45+00:00",
-  "last_publish_commit": "4c2d986391f939d8413bf08171b5d92f9f1c4cd7",
+  "last_completed_job_id": 1274,
+  "last_publish_at": "2026-12-08T17:49:08+00:00",
+  "last_publish_commit": "92eaf913ff08599fed4b76769b40afa938890730",
   "last_publish_error": null,
-  "published_completed": 72
+  "published_completed": 73
 }
