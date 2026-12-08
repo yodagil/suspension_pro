@@ -1,7 +1,7 @@
 # 안정영역: 세 모델 비교
 
 <!-- unify-1350-status:start -->
-**조향 명령각 4°의 추가 150조건 계산을 진행합니다.** 완료 후 총 1,350개, 마모별 270개입니다. [4° 진행 상태](carsim_fullcar_steer40_150/README.md)와 [1,350조건 통합 경로](carsim_fullcar_1350/README.md)를 확인하세요. 기존 1,200개 결과는 보존합니다.
+**통합 완료: 1,350/1,350.** MAT·PNG·이미지 바인딩·LUT·QC CSV 검증을 마쳤습니다.
 <!-- unify-1350-status:end -->
 
 안정영역 **1,200조건의 통합 경로**는 [`carsim_fullcar_1200/`](carsim_fullcar_1200/README.md)입니다. 원래 1,050조건과 조향 3.5°의 추가 150조건을 원래 JobID 그대로 한 폴더에 모으며, [통합 진행 상태](carsim_fullcar_1200/progress.json)에 실제 검증 완료 수를 기록합니다. 원본 배치의 입력 서명과 개별 결과는 각 기존 폴더에도 보존합니다.

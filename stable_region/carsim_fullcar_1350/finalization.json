@@ -1,0 +1,48 @@
+{
+  "aggregate_bytes": 1179218,
+  "aggregate_file": "carsim_fullcar_stability_LUT_1350.mat",
+  "aggregate_sha256": "40375064da737f84596478a52255bf0c82842788ce9467c9fab70c20889cd7f6",
+  "all_arrays_reloaded_and_verified": true,
+  "all_cases_freshly_reaudited": true,
+  "all_images_bound_to_source": true,
+  "all_previous_1200_hashes_preserved": true,
+  "all_source_batches_preserved": true,
+  "common_physics_and_engine_verified": true,
+  "completed": 1350,
+  "consolidation_signature": "f5cc2110d6a149a3c868f458e03b2cca5077c4438c1f2e768435fe0398656c36",
+  "images": 1350,
+  "images_copied_without_edit": true,
+  "manifest_bytes": 3363036,
+  "manifest_file": "input_manifest.json",
+  "manifest_sha256": "1ee4aceb15fcb701693ddc53473b63726f108c28c15823644ba7d8d7f2d205a6",
+  "numerically_verified_cases": 1350,
+  "physics_recomputed": false,
+  "previous_1200_consolidation_signature": "4ee8c54ff451bcaeb899bfb013b4c65fb5a3f70da786fc8188680b9a388618f8",
+  "progress": "1350/1350",
+  "qc_csv": "carsim_fullcar_stability_QC_1350.csv",
+  "qc_csv_bytes": 1538378,
+  "qc_csv_sha256": "49f672f31916bad3e95be08994873a33ebcc23440577bed84bd0e71f11a92574",
+  "source_batch_bindings_verified": true,
+  "source_batches": [
+    {
+      "end": 1050,
+      "name": "original_1050",
+      "signature": "5d495d2a27cfd1876356b210b5949dbccfc562ecdf43fc06cf0211c7e652a396",
+      "start": 1
+    },
+    {
+      "end": 1200,
+      "name": "steer35_150",
+      "signature": "2252921c11106ccbfeb57892d1f82396021e2f2b41e788b839d0fa8762cacf00",
+      "start": 1051
+    },
+    {
+      "end": 1350,
+      "name": "steer40_150",
+      "signature": "890ffd6d76cd7a12d2db310e0cb1891b67ae92e7caa8859f7048b5454ada3732",
+      "start": 1201
+    }
+  ],
+  "status": "complete",
+  "total": 1350
+}

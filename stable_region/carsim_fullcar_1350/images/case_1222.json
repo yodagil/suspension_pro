@@ -1,0 +1,13 @@
+{
+  "job_id": 1222,
+  "source_sha256": "a13d50d2eca7c0237f6a0febe0738a11575aa3f7011065a5464929ea79606e24",
+  "image_sha256": "d9af7e73f9d195b2d125e4348987830f2f842ae0fc84983277785a751041c024",
+  "created_utc": "2026-12-08T15:13:24.718919+00:00",
+  "fixed_axes": [
+    -3,
+    3,
+    -1.5,
+    1.5
+  ],
+  "geometry": "exact accepted-cell union and four-vertex H grid-cell boundary"
+}

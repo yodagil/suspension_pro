@@ -1,0 +1,76 @@
+{
+  "aggregate_complete": true,
+  "aggregate_file": "carsim_fullcar_stability_LUT_1350.mat",
+  "completed": 1350,
+  "failed": 0,
+  "images": 1350,
+  "images_copied_without_edit": true,
+  "missing_ids": [],
+  "pending": 0,
+  "progress": "1350/1350",
+  "qc_csv": "carsim_fullcar_stability_QC_1350.csv",
+  "status": "complete",
+  "total": 1350,
+  "wear_progress": [
+    {
+      "completed": 270,
+      "progress": "270/270",
+      "total": 270,
+      "wear": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "wear_case_id": 1
+    },
+    {
+      "completed": 270,
+      "progress": "270/270",
+      "total": 270,
+      "wear": [
+        25,
+        25,
+        0,
+        0
+      ],
+      "wear_case_id": 2
+    },
+    {
+      "completed": 270,
+      "progress": "270/270",
+      "total": 270,
+      "wear": [
+        50,
+        50,
+        25,
+        25
+      ],
+      "wear_case_id": 3
+    },
+    {
+      "completed": 270,
+      "progress": "270/270",
+      "total": 270,
+      "wear": [
+        0,
+        0,
+        25,
+        25
+      ],
+      "wear_case_id": 4
+    },
+    {
+      "completed": 270,
+      "progress": "270/270",
+      "total": 270,
+      "wear": [
+        25,
+        25,
+        50,
+        50
+      ],
+      "wear_case_id": 5
+    }
+  ]
+}
