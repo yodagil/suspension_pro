@@ -3,7 +3,7 @@
   "model": "carsim_fullcar",
   "pid": 3864,
   "invocation_started_at": "2026-12-08T13:12:17+00:00",
-  "status": "running",
+  "status": "range_complete",
   "total": 150,
   "global_total": 1350,
   "extension_total": 150,
@@ -11,7 +11,7 @@
   "end_id": 1350,
   "shard_name": "steer40_1201_1350",
   "scope": "assigned_inclusive_job_id_range",
-  "active_job_id": 1350,
+  "active_job_id": null,
   "newly_completed": 150,
   "command": [
     "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
@@ -40,7 +40,7 @@
   "environment_lifetime_guaranteed": false,
   "batch_signature": "890ffd6d76cd7a12d2db310e0cb1891b67ae92e7caa8859f7048b5454ada3732",
   "resumed": 0,
-  "last_heartbeat_at": "2026-12-08T21:49:10+00:00",
+  "last_heartbeat_at": "2026-12-08T21:49:18+00:00",
   "completed": 150,
   "completed_in_range": 150,
   "progress_text": "150/150",
@@ -61,8 +61,12 @@
   "active_log": "shards/steer40_1201_1350/logs/case_1350.log",
   "child_pid": null,
   "last_completed_job_id": 1350,
-  "last_publish_at": "2026-12-08T21:49:09+00:00",
-  "last_publish_commit": "44ca7bae153bfc0a4cb91add7c0cb64cac1b68eb",
+  "last_publish_at": "2026-12-08T21:49:13+00:00",
+  "last_publish_commit": "e23857ef37a4d025a86639b40dbd0381bd4d3dd4",
   "last_publish_error": null,
-  "published_completed": 149
+  "published_completed": 150,
+  "finished_at": "2026-12-08T21:49:13+00:00",
+  "range_completion": "range_completion_1201_1350.json",
+  "extension_150_complete": true,
+  "aggregate": "carsim_fullcar_steer40_stability_LUT_150.mat"
 }
