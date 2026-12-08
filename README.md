@@ -1,5 +1,9 @@
 # suspension_pro
 
+<!-- unify-1350-status:start -->
+**조향 명령각 4°의 추가 150조건 계산을 진행합니다.** 완료 후 총 1,350개, 마모별 270개입니다. [4° 진행 상태](stable_region/carsim_fullcar_steer40_150/README.md)와 [1,350조건 통합 경로](stable_region/carsim_fullcar_1350/README.md)를 확인하세요. 기존 1,200개 결과는 보존합니다.
+<!-- unify-1350-status:end -->
+
 안정영역의 통합 결과는 [`stable_region/carsim_fullcar_1200/`](stable_region/carsim_fullcar_1200/README.md)에서 관리합니다. 원래 조향 0~3°의 1,050조건과 추가 조향 3.5°의 150조건을 합친 **1,200조건(마모별 240조건)**이며, 검증된 완료 수는 [통합 진행 상태](stable_region/carsim_fullcar_1200/progress.json)를 확인하세요. 아래 `result/`의 1,050개 주행 궤적과 안정영역 계산은 별도 결과입니다.
 
 <!-- unify-1200-status:start -->

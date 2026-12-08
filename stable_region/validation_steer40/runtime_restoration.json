@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "installed_packages": 193,
+  "explicit_lock_sha256": "7cc74dc79c80f26b968ea5af46f7522716b4c2a20fb29a9a530fc987b6acabaa",
+  "runtime_prefix": "/workspace/work/octave-runtime/env",
+  "wrapper": "/workspace/work/octave-runtime/run-in-env.sh",
+  "wrapper_sha256": "04ae49b9efdec17841a9822bca7e6fccdeef3e3695eb23a43e27640344c04d5a",
+  "pinned_package_sha256_checked": {
+    "octave": {
+      "version": "10.3.0",
+      "build": "pl5321hd0fbda6_4",
+      "sha256": "8707d21fe143f818414ffe2e1e8e5401a6447aa5084837cc5aed8fb28d9c0234"
+    },
+    "gxx_impl_linux-64": {
+      "version": "16.2.0",
+      "build": "h0d273dc_7",
+      "sha256": "f873532a86ce9073a7255dec909472c2a271a57db938f383b630a3caa0b47709"
+    },
+    "gxx_linux-64": {
+      "version": "16.2.0",
+      "build": "h23aca61_2",
+      "sha256": "b3dfa09210788fff127a5b7f3aa0ab1f9a83627ae7bd45e8aa5bb6dcf9039bef"
+    },
+    "gcc_linux-64": {
+      "version": "16.2.0",
+      "build": "h0ab548f_2",
+      "sha256": "b9817e310019a9c8b79e46335c87e478c7646d2fcc727cc53bb5a3e8ce276c1d"
+    },
+    "libstdcxx": {
+      "version": "16.2.0",
+      "build": "h934c35e_7",
+      "sha256": "fa7018298629fc429971fffd6ecba3d27a7b02e4e890d6a93ea01ffebe8cb745"
+    }
+  },
+  "method": "conda-standalone26.9.4.post1 exact explicit URL/MD5 lock; runtime executed through original micromamba2.10.0 activation",
+  "HOME_unchanged": true,
+  "validation": [
+    "octave10.3.0CLI",
+    "compilerGCC16.2.0-7",
+    "linear solve",
+    "mkoctfileCXX/CXXFLAGS/LDFLAGS query",
+    "original handoff smoke_runtime.m without modifications: context526 trim valid",
+    "two frozen MEX RHS and observations bitwise equal",
+    "original zero-tyre lift two initial points",
+    "all7381 handling-reference grid nodes exact",
+    "runtime loader resolves frozen MEX and OpenMP dependencies"
+  ],
+  "project_models_modified": false,
+  "project_MEX_builds": 0,
+  "restored_original_mex_sha256": {
+    "hmc_mex.mex": "da8175679e57d47086f23a645806272eb613c9cc3695f8684572deea1b99a955",
+    "stable_region/code/hmc_region_mex.mex": "0218babeb33e18b403cbf2113be53d328bc0da58546bea82304b1696bc617194"
+  },
+  "context526_sha256": "223682cafd91169f59b524f2ad8f94836980bf61c926a23bf718acaac74e590c",
+  "full_region_rollouts": 0,
+  "checked_at_utc": "2026-12-08T13:05:01.604984+00:00",
+  "smoke_log": "original_handoff_smoke.log",
+  "original_handoff_archive_sha256": "f3b0e6219acd83c971e8c403a7b615bb4cd0ee2bef3aaa6814e6e9859f8fb716",
+  "original_mex_bytes_match_committed_archive": true,
+  "original_mex_archive_members": {
+    "hmc_mex.mex": [
+      "suspension_pro_handoff_526_1050/hmc_mex.mex"
+    ],
+    "stable_region/code/hmc_region_mex.mex": [
+      "suspension_pro_handoff_526_1050/stable_region/code/hmc_region_mex.mex"
+    ]
+  }
+}
