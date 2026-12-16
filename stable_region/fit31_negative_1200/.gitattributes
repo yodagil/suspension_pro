@@ -1,0 +1,2 @@
+# Preserve the byte hashes of frozen inputs, sources and produced artifacts.
+* -text
