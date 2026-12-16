@@ -1,0 +1,19 @@
+{
+  "model_id": "fit_31",
+  "scope": "Archived CarSim at 70km/h, mu=.6, C1-C5, -.5 through -3.5deg only",
+  "comparisons": [
+    {
+      "job_id": 89,
+      "status": "PASS",
+      "carsim_iou_5s": 0.9974160206718345,
+      "carsim_iou_10s": 0.9974160206718345,
+      "archived_carsim_sha256": "29757ce61a9ddf38c5a2c8afa326c95eb57b65963266333fbdf119cb68130e6b",
+      "new_model_mat_sha256": "f05eefc0c9b505fca7613dce77a8dc23d54edca8d2e08fedb12cb86789854274",
+      "batch_signature": "01ff397c5bf2d98f251e7562506fa60129fff76eebc0294ea9964e863660ced4",
+      "carsim_execution_in_this_batch": false
+    }
+  ],
+  "expected_total": 35,
+  "compared": 1,
+  "all_pass": false
+}

@@ -1,7 +1,7 @@
 {
   "status": "PASS",
-  "checked_at_utc": "2026-12-16T11:17:51.329518+00:00",
-  "isolated_tests_passed": 11,
+  "checked_at_utc": "2026-12-16T11:23:17.048351+00:00",
+  "isolated_tests_passed": 12,
   "tests_command": "python /workspace/work/fit31_negative_1200/tests/test_supervision.py",
   "compilation": "py_compile PASS",
   "heavy_integrations_started_by_batch_agent": 0,
@@ -12,7 +12,7 @@
     },
     {
       "path": "/workspace/work/fit31_negative_1200/ensure_fit31_negative_running.py",
-      "sha256": "a91c0dca9bbf95442292f15b897871e739f2151467aac8e5ff86957d0cd51943"
+      "sha256": "7bc1d7bbad30eb982af520540daaed13d5f9222643392974cdcf0254741715ce"
     },
     {
       "path": "/workspace/work/fit31_negative_1200/code/fit31_prepare_context.m",
@@ -28,7 +28,7 @@
     },
     {
       "path": "/workspace/work/fit31_negative_1200/tests/test_supervision.py",
-      "sha256": "5faa4c874f768c98f4e39c0dcad291d45be4913973e4c4462d05041fecf988a8"
+      "sha256": "d25bdf11b41bc92cea4cb83bd164f8b09e5ca9ec26bb3983883ae3192fd9336f"
     }
   ],
   "coverage": [
@@ -41,7 +41,8 @@
     "explicit stop",
     "every reached ten-count milestone",
     "exclude failed and unrendered counts",
-    "ticker cannot overwrite paused state"
+    "ticker cannot overwrite paused state",
+    "empty /proc kernel cmdline skipped plus actual read-only process scan"
   ],
   "production_first_case_audit": "Handled independently by root and artifact/science agents"
 }
