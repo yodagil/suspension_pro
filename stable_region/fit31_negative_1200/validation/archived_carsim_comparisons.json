@@ -131,9 +131,19 @@
       "new_model_mat_sha256": "c456032d2ef8cfb44019f172c9127c4cb9f75ce42026e950df7dc23defe1349c",
       "batch_signature": "01ff397c5bf2d98f251e7562506fa60129fff76eebc0294ea9964e863660ced4",
       "carsim_execution_in_this_batch": false
+    },
+    {
+      "job_id": 335,
+      "status": "PASS",
+      "carsim_iou_5s": 0.9925925925925928,
+      "carsim_iou_10s": 0.9925925925925928,
+      "archived_carsim_sha256": "6bd395945197c33e75631f79da5f332da95f8d3403973c52267864745fcc3fe7",
+      "new_model_mat_sha256": "c0b7e4293155bab832569350b349dd3d465fae06833d6769b2dec72574f9659f",
+      "batch_signature": "01ff397c5bf2d98f251e7562506fa60129fff76eebc0294ea9964e863660ced4",
+      "carsim_execution_in_this_batch": false
     }
   ],
   "expected_total": 35,
-  "compared": 13,
+  "compared": 14,
   "all_pass": false
 }
