@@ -1,0 +1,235 @@
+{
+  "schema": "FIT31_SCIENTIFIC_AUDIT_V1",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-16T11:11:12.427090+00:00",
+  "archive_sha256": "dba8690a0ecd298c863b62c680e0c8a1503d45d5a54f326c47e5cb30498a2c8b",
+  "archive_bytes": 217306782,
+  "archive_file_hashes_checked": 954,
+  "model": "fit_31 shared independent 34-state full-car",
+  "canonical_shared_model_sha256": "9153538599aaa25dbedbef6cb8d1e3c1fc09f33bb34a33656c5836563f6e6f20",
+  "shared_contexts_sha256": "7ebe6b098fb00a7b6df95c96cd171d854bf8027fccc5c676fc3c02fa5d94e2fb",
+  "frozen_physics_sources": [
+    {
+      "path": "HMC_FullCar_Revised.m",
+      "sha256": "3eb2d3c387a09d9cfff6f5129c35cefa80d6fda883ac072ca348d42c7c178166"
+    },
+    {
+      "path": "hmc_native_run.m",
+      "sha256": "2b2a535f0f057426f251312f9695a5b1772487f63fff834a5229268270519ab4"
+    },
+    {
+      "path": "tire_fields.inc",
+      "sha256": "5369757e197fa34bee547bffa1641cf7157607c73ac21b3892f468ccfa323651"
+    },
+    {
+      "path": "hmc_mex.cpp",
+      "sha256": "35441dad8d4e2dffe91e103b981aecc1891a089f7200c2bd07745b5bda86482f"
+    },
+    {
+      "path": "hmc_apply_calibration.m",
+      "sha256": "a4dc652de68dcd5c46347d45f613156a60279b9ee5244c5fffeb2b01c0bf38b1"
+    },
+    {
+      "path": "calibration_active.json",
+      "sha256": "1e3ac432f56c023f69be9b046bcecf9805212922827dd750026e4984204b6913"
+    },
+    {
+      "path": "hmc_native.cpp",
+      "sha256": "f80c0cd116a67c173cd9b5f0a3b52780f0ed1e5498edeb132eada4a2a41d3dc9"
+    },
+    {
+      "path": "stable_region/code/stable_region_sha256.m",
+      "sha256": "bf3b6fc00e1594ff860b8939ee448ae05e004c5f20bbc696b209de726636e11a"
+    },
+    {
+      "path": "stable_region/code/reference_handling.m",
+      "sha256": "88faddf69c816300e65314fc93ed92f1f46c040be00fbd04cfd53bd3982b438f"
+    },
+    {
+      "path": "stable_region/code/hmc_region_mex.cpp",
+      "sha256": "f1296e265e9cb0d92eedbde861bfde9690a3d68db17a0ba8a240c51c1b4aed61"
+    }
+  ],
+  "canonical_D_identical_across_archived_cases": true,
+  "runtime_fixed_options_identical_except": [
+    "steer_deg",
+    "wear",
+    "trim_seed_y"
+  ],
+  "command_multiplier": 1.001652002400388,
+  "vehicle_steering_wheel_over_roadwheel_ratio": 14.805,
+  "wear_mapping": {
+    "C1": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "C2": [
+      25,
+      25,
+      0,
+      0
+    ],
+    "C3": [
+      50,
+      50,
+      25,
+      25
+    ],
+    "C4": [
+      0,
+      0,
+      25,
+      25
+    ],
+    "C5": [
+      25,
+      25,
+      50,
+      50
+    ]
+  },
+  "archived_comparison_domain": {
+    "speed_kmh": 70,
+    "mu": 0.6,
+    "command_steer_deg": [
+      -0.5,
+      -1,
+      -1.5,
+      -2,
+      -2.5,
+      -3,
+      -3.5
+    ],
+    "wear_cases": 5,
+    "negative_cases": 35,
+    "Final_comparisons": 70
+  },
+  "archived_IoU": {
+    "5": {
+      "count": 35,
+      "minimum": 0.989247311827957,
+      "mean": 0.9986200390908424,
+      "pooled": 0.998705694942254
+    },
+    "10": {
+      "count": 35,
+      "minimum": 0.989247311827957,
+      "mean": 0.9986200390908424,
+      "pooled": 0.998705694942254
+    }
+  },
+  "archived_mask_policy_verified": {
+    "point_shape": [
+      61,
+      121,
+      2
+    ],
+    "cell_shape": [
+      60,
+      120,
+      2
+    ],
+    "cell_rule": "Four accepted vertices AND separately integrated accepted center at each horizon; center inside static H",
+    "centers_candidate_rule": "Union of four-vertex candidates for 5s and 10s, intersected with center H",
+    "all_70_comparisons_pass_98percent": true
+  },
+  "reference_policy": {
+    "mode": "shared_physical_model_own_actual_trim",
+    "angle": "Measured independent-model mean front-wheel angle at its own trim",
+    "static_constants": "Frozen external static MF reference, kept as archived per wear; not rebuilt from canonical dynamic D",
+    "update_per_condition": [
+      "ux",
+      "mu",
+      "mu_scale_x",
+      "mu_scale_y",
+      "delta",
+      "cdelta",
+      "sdelta"
+    ],
+    "mu_scale": "mu/0.9",
+    "not_an_invariant_stability_certificate": true
+  },
+  "grid": {
+    "nodes": [
+      61,
+      121
+    ],
+    "cell_shape": [
+      60,
+      120
+    ],
+    "unique_exact_v_axes": 2,
+    "unique_exact_r_axes": 2,
+    "max_axis_difference_from_first_v": 8.881784197001252e-16,
+    "max_axis_difference_from_first_r": 4.440892098500626e-16,
+    "recommendation": "Use exact tag-specific native axes for archived-case reproduction. Explicitly pin one numeric canonical grid for other conditions."
+  },
+  "cross_platform_runtime": {
+    "status": "PASS",
+    "source_bytes_unchanged": true,
+    "native_binary_sha256": "1ac6381878f068348b6eac87b6d0ecf104af4aa605e3f7bedd954c2bc030079f",
+    "region_binary_sha256": "828bd194255d44e6401451082def6f1a9cf7fbb6eb5463ceebd0469edc3a1f0e",
+    "fresh_region_probe_points": 9,
+    "region_probe_cases": [
+      "C1_m005",
+      "C3_m035",
+      "C5_m025"
+    ],
+    "two_horizon_masks_identical_to_Windows_archive": true,
+    "raw_numeric_fields_compared_per_case": 41,
+    "maximum_region_scaled_error": 5.679669129902049e-14,
+    "fresh_own_trims": 3,
+    "step_trace_samples_per_case": 2401,
+    "step_trace_cases": [
+      "C1_m035",
+      "C3_m015"
+    ],
+    "maximum_step_scaled_error": 1.282232117800583e-14,
+    "predefined_scaled_tolerance": 1e-07,
+    "all_35_full_grids_replayed_on_Linux": false,
+    "new_CarSim_process_started": false,
+    "first_fresh_full_grid_replay": {
+      "job_id": 89,
+      "tag": "C1_m005",
+      "all_archived_masks_bit_identical": true,
+      "exact_source_axes_preserved": true,
+      "CarSim_IoU_5s": 0.9974160206718345,
+      "CarSim_IoU_10s": 0.9974160206718345,
+      "new_CarSim_execution": false
+    }
+  },
+  "requested_batch_scope": {
+    "total": 1200,
+    "negative_steer_deg": [
+      -0.5,
+      -1,
+      -1.5,
+      -2,
+      -2.5,
+      -3,
+      -3.5,
+      -4
+    ],
+    "zero_steer_sweep_cases": 0,
+    "archived_CarSim_comparison_conditions": 35,
+    "other_conditions_without_archived_CarSim_comparison": 1165,
+    "positive_C2_C3_plus3p5": "Outside negative batch count",
+    "condition_table_exact_cartesian_product_verified": true
+  },
+  "limits": [
+    "Archived comparisons establish the supplied fixed model agreement for exactly70km/h,mu0.6,C1-C5,-0.5 through-3.5degrees, not all1200conditions.",
+    "The frozen protocol includes protected/focused boundary witnesses; no claim that every archived comparison is an independent held-out generalization trial is made.",
+    "Internal zero-steer equilibrium used to initialize two step-response reproduction tests is not a zero-degree sweep case."
+  ],
+  "evidence": {
+    "provided_verifier.json": "f5e59c2a7e607a33ffcf98b9333d6bfb5230a4ec5399995e25ad9c19d11c33a5",
+    "frozen_contexts_policy_audit.json": "dfd18a75a193ffa9f3d353c20f60794ef6aee0b3799e498e97422af65eaa8a58",
+    "independent_archived_mask_iou_audit.json": "5c2fe7bd6d1c49dbd5d2fdd3d4d10df2a7ae4bd457d3278de7a05622c5d17389",
+    "independent_runtime_replay_audit.json": "71f0cf5b1b23099515e59930a805d8c76e42f910394c50ab0a567de5f5b3f5a1",
+    "first_fresh_full_grid_audit.json": "1a6ef4901e6b3e53e111e816e763588064f900e20d7a1bf2821458ae0324b341",
+    "negative_condition_table_audit.json": "04678e1526392646d9ee36e9557a36f13456360caa1f9670641e4fcea0dbd0e9",
+    "batch_science_review.json": "56e5c4b9773a1d21508d874706fe4efc9c5c9d091449af950f4b98da022a9f5c"
+  }
+}

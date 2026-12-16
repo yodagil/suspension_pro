@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "layout": "published",
+  "checked_at_utc": "2026-12-16T11:04:50.428433+00:00",
+  "files": {
+    "model/shared_vehicle_model.mat": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/shared_vehicle_model.mat",
+      "sha256": "9153538599aaa25dbedbef6cb8d1e3c1fc09f33bb34a33656c5836563f6e6f20"
+    },
+    "model/calibrated_contexts.mat": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/calibrated_contexts.mat",
+      "sha256": "7ebe6b098fb00a7b6df95c96cd171d854bf8027fccc5c676fc3c02fa5d94e2fb"
+    },
+    "model/candidate_frozen.json": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/candidate_frozen.json",
+      "sha256": "2c36f8040fa80d71cb8334f72760a0b14e4e55a942f84c852f8761bb6b454cee"
+    },
+    "model/shared_context_proof.json": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/shared_context_proof.json",
+      "sha256": "1f194c00a9f9a5757954b97644507bfd261795e35c2ace69e0f8425dd34aefc5"
+    },
+    "model/kernel/HMC_FullCar_Revised.m": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/kernel/HMC_FullCar_Revised.m",
+      "sha256": "3eb2d3c387a09d9cfff6f5129c35cefa80d6fda883ac072ca348d42c7c178166"
+    },
+    "model/kernel/hmc_native_run.m": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/kernel/hmc_native_run.m",
+      "sha256": "2b2a535f0f057426f251312f9695a5b1772487f63fff834a5229268270519ab4"
+    },
+    "model/kernel/hmc_mex.cpp": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/kernel/hmc_mex.cpp",
+      "sha256": "35441dad8d4e2dffe91e103b981aecc1891a089f7200c2bd07745b5bda86482f"
+    },
+    "model/kernel/hmc_apply_calibration.m": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/kernel/hmc_apply_calibration.m",
+      "sha256": "a4dc652de68dcd5c46347d45f613156a60279b9ee5244c5fffeb2b01c0bf38b1"
+    },
+    "model/kernel/hmc_native.cpp": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/kernel/hmc_native.cpp",
+      "sha256": "f80c0cd116a67c173cd9b5f0a3b52780f0ed1e5498edeb132eada4a2a41d3dc9"
+    },
+    "model/kernel/tire_fields.inc": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/kernel/tire_fields.inc",
+      "sha256": "5369757e197fa34bee547bffa1641cf7157607c73ac21b3892f468ccfa323651"
+    },
+    "model/kernel/stable_region/code/reference_handling.m": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/kernel/stable_region/code/reference_handling.m",
+      "sha256": "88faddf69c816300e65314fc93ed92f1f46c040be00fbd04cfd53bd3982b438f"
+    },
+    "model/kernel/stable_region/code/hmc_region_mex.cpp": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/kernel/stable_region/code/hmc_region_mex.cpp",
+      "sha256": "f1296e265e9cb0d92eedbde861bfde9690a3d68db17a0ba8a240c51c1b4aed61"
+    },
+    "model/kernel/stable_region/code/stable_region_sha256.m": {
+      "path": "/workspace/work/suspension_fit31_negative_1200/stable_region/fit31_negative_1200/model/kernel/stable_region/code/stable_region_sha256.m",
+      "sha256": "bf3b6fc00e1594ff860b8939ee448ae05e004c5f20bbc696b209de726636e11a"
+    }
+  }
+}

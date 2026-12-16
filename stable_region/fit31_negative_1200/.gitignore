@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pending
+*.tmp
+.artifact_audit_cache.json
+checkpoints/
+logs/

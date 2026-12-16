@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scope": "isolated local bare-Git publication contract tests; no GitHub push performed",
+  "tests": 10,
+  "actual_github_push": false,
+  "recorded_at_utc": "2026-12-16T11:06:19.459531+00:00",
+  "source_sha256": {
+    "publish_fit31.py": "2a1880576385d075b0cda6be75aa5a98b5c213798b95875b38cea7720a498d1c",
+    "tests/test_publish_fit31.py": "0d3e8b94c095d6d65941a98cd13d2065eb82178a44882c7d0c51c75de6e35b54",
+    "PUBLISHER_CONTRACT.md": "f632d56a22fd5ef87f88780d194a0921e3f7b7aa2a6fd4cff1d12077dfbd81c0"
+  }
+}

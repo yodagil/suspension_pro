@@ -1,0 +1,111 @@
+{
+  "status": "RUNTIME_VALIDATED_BATCH_PENDING",
+  "run_eligible": false,
+  "model_id": "fit_31",
+  "recorded_at_utc": "2026-12-16T10:37:19.167050+00:00",
+  "expected_archive": {
+    "filename": "HMC_FullCar_fit31.zip",
+    "bytes": 217306782,
+    "sha256": "dba8690a0ecd298c863b62c680e0c8a1503d45d5a54f326c47e5cb30498a2c8b",
+    "cloud_archive_found": true
+  },
+  "conditions": {
+    "speed_kmh": [
+      50,
+      60,
+      70,
+      80,
+      90,
+      100
+    ],
+    "mu": [
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "tire_case_labels": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "tire_case_mapping": "Verify package README and frozen data before execution",
+    "command_steer_deg": [
+      -0.5,
+      -1,
+      -1.5,
+      -2,
+      -2.5,
+      -3,
+      -3.5,
+      -4
+    ],
+    "total": 1200,
+    "zero_steer_baseline_count": 0,
+    "strictly_negative_count": 1200,
+    "excluded_zero_steer_count": 150
+  },
+  "grid": {
+    "vy_mps": {
+      "minimum": -3,
+      "maximum": 3,
+      "step": 0.1,
+      "nodes": 61
+    },
+    "r_radps": {
+      "minimum": -1.5,
+      "maximum": 1.5,
+      "step": 0.025,
+      "nodes": 121
+    },
+    "horizons_s": [
+      5,
+      10
+    ],
+    "cell_policy": "Retain original four-vertex and actual integrated center rule"
+  },
+  "execution_requirements": [
+    "Verify exact uploaded ZIP bytes/SHA256 before extraction",
+    "Read README.ko.md and package source/parameter/validation pins",
+    "Compile same supplied kernel if Windows MEX is not usable",
+    "Verify small archived cases before full run",
+    "Freeze common model equations and parameters across every condition",
+    "Recompute condition-specific trims and reference states",
+    "Store resumable checkpoints and per-case MAT/image/CSV",
+    "Preserve model A and all existing positive results"
+  ],
+  "reported_carsim_validation": {
+    "status": "REPORTED_PENDING_PACKAGE_AUDIT",
+    "cases": 35,
+    "speed_kmh": 70,
+    "mu": 0.6,
+    "command_steer_deg": [
+      -0.5,
+      -1,
+      -1.5,
+      -2,
+      -2.5,
+      -3,
+      -3.5
+    ],
+    "claim": "IoU >=98% only for archived 35 cases; no extrapolated validation claim for other conditions"
+  },
+  "github": {
+    "repository": "https://github.com/yodagil/suspension_pro",
+    "publishing_authorized": true,
+    "planned_branch": "stable-region-fit31-negative-1200",
+    "planned_folder": "stable_region/fit31_negative_1200",
+    "push_started": false
+  },
+  "counts": {
+    "success": 0,
+    "known_empty": 0,
+    "failed": 0,
+    "not_run": 1200
+  },
+  "latest_user_scope": "Exclude all zero-steering cases",
+  "scope_updated_at_utc": "2026-12-16T10:41:40.839738+00:00"
+}

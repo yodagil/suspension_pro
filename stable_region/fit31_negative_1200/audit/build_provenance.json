@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-12-16T10:54:35.984126+00:00",
+  "platform": "GNU Octave 10.3.0 / Linux x86_64",
+  "compiler": "x86_64-conda-linux-gnu-c++ (conda-forge gcc 16.2.0-7) 16.2.0",
+  "cxxflags": "-fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /workspace/work/octave-runtime/env/include -std=c++17 -O2 -fwrapv -DNDEBUG -fopenmp",
+  "ldflags": "-Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/workspace/work/octave-runtime/env/lib -Wl,-rpath-link,/workspace/work/octave-runtime/env/lib -L/workspace/work/octave-runtime/env/lib -fopenmp",
+  "original_archive_source_unchanged": true,
+  "runtime_source_copy_exact": true,
+  "physics_source_replaced": false,
+  "frozen_D_used_directly": true,
+  "calibration_applied_again": false,
+  "sources": [
+    {
+      "path": "HMC_FullCar_Revised.m",
+      "sha256": "3eb2d3c387a09d9cfff6f5129c35cefa80d6fda883ac072ca348d42c7c178166"
+    },
+    {
+      "path": "hmc_native_run.m",
+      "sha256": "2b2a535f0f057426f251312f9695a5b1772487f63fff834a5229268270519ab4"
+    },
+    {
+      "path": "tire_fields.inc",
+      "sha256": "5369757e197fa34bee547bffa1641cf7157607c73ac21b3892f468ccfa323651"
+    },
+    {
+      "path": "hmc_mex.cpp",
+      "sha256": "35441dad8d4e2dffe91e103b981aecc1891a089f7200c2bd07745b5bda86482f"
+    },
+    {
+      "path": "hmc_apply_calibration.m",
+      "sha256": "a4dc652de68dcd5c46347d45f613156a60279b9ee5244c5fffeb2b01c0bf38b1"
+    },
+    {
+      "path": "calibration_active.json",
+      "sha256": "1e3ac432f56c023f69be9b046bcecf9805212922827dd750026e4984204b6913"
+    },
+    {
+      "path": "hmc_native.cpp",
+      "sha256": "f80c0cd116a67c173cd9b5f0a3b52780f0ed1e5498edeb132eada4a2a41d3dc9"
+    },
+    {
+      "path": "stable_region/code/stable_region_sha256.m",
+      "sha256": "bf3b6fc00e1594ff860b8939ee448ae05e004c5f20bbc696b209de726636e11a"
+    },
+    {
+      "path": "stable_region/code/reference_handling.m",
+      "sha256": "88faddf69c816300e65314fc93ed92f1f46c040be00fbd04cfd53bd3982b438f"
+    },
+    {
+      "path": "stable_region/code/hmc_region_mex.cpp",
+      "sha256": "f1296e265e9cb0d92eedbde861bfde9690a3d68db17a0ba8a240c51c1b4aed61"
+    }
+  ],
+  "binaries": [
+    {
+      "path": "runtime/kernel/hmc_mex.mex",
+      "sha256": "1ac6381878f068348b6eac87b6d0ecf104af4aa605e3f7bedd954c2bc030079f",
+      "bytes": 151048
+    },
+    {
+      "path": "runtime/kernel/stable_region/code/hmc_region_mex.mex",
+      "sha256": "828bd194255d44e6401451082def6f1a9cf7fbb6eb5463ceebd0469edc3a1f0e",
+      "bytes": 195072
+    }
+  ],
+  "validation_report_sha256": "afb99674c5f492c06f0be257157304e40ad30b608fe0c04d8c6677b616f06e47",
+  "validation_scope": "9 archived region points with both5/10s;2 archived12ssteptraces;3 freshcoldtrims;nofullgridreplayyet;noactualCarSimlaunch",
+  "numerical_model_changes": [],
+  "compiler_executable": "x86_64-conda-linux-gnu-c++"
+}

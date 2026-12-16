@@ -1,0 +1,67 @@
+{
+  "schema": "FIT31_FINAL_SUPERVISION_READONLY_REVIEW_V1",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-16T11:19:06.972843+00:00",
+  "scope": "Final controller and recovery scripts; read-only review of production behavior and matching contract-test evidence. No new worker or integration launched.",
+  "reviewed_files": [
+    {
+      "path": "code/run_fit31_batch.py",
+      "sha256": "ed7815a79fbc7c65b5c1877ac4b124c3fae577239c8bf73e16195e625b99effb"
+    },
+    {
+      "path": "ensure_fit31_negative_running.py",
+      "sha256": "a91c0dca9bbf95442292f15b897871e739f2151467aac8e5ff86957d0cd51943"
+    }
+  ],
+  "remaining_blockers_in_reviewed_scripts": [],
+  "resolved_findings": [
+    {
+      "finding": "Heartbeat ticker could overwrite a later intentional paused status with an older running snapshot",
+      "resolution": "Shared RLock serializes dictionary snapshot plus atomic replacement; ticker is stopped/joined and final authoritative heartbeat written."
+    },
+    {
+      "finding": "Recovery complete path trusted stored final status without a fresh remote verification",
+      "resolution": "Complete now requires finalization_verified, both 1200 counts, no publish error, matching commit identities, local complete1200 seal, plus successful publisher --verify-completed with complete/verified_completed_count1200 response."
+    }
+  ],
+  "checks": {
+    "immutable_compute_sources_unchanged": true,
+    "source_context_and_checkpoint_signature_failure_blocks": true,
+    "single_supervisor_lifetime_lock": true,
+    "shared_original_four_CPU_resource_lock": true,
+    "worker_inherits_lifetime_and_resource_FDs": true,
+    "orphan_native_PID_command_and_resource_lock_checks_before_restart": true,
+    "existing_processes_never_terminated": true,
+    "actual_PID_heartbeat_and_native_CPU_observation": true,
+    "intentional_stop_flags_and_paused_by_limit_respected": true,
+    "failed_or_blocked_state_not_automatically_bypassed": true,
+    "publication_failures_keep_computation_running_and_pending_cases_are_retried": true,
+    "all_35_archived_pairs_both_horizons_minimum_98percent_gate_before_remaining1165": true,
+    "final1200_requires_local_MAT_image_LUT_manifest_audit_and_remote_publication_proof": true
+  },
+  "ten_case_notifications": {
+    "count": "min(runner_state.completed, progress.artifacts_ready) for matching frozen batch",
+    "milestone_step": 10,
+    "failed_or_unrendered_cases_excluded": true,
+    "outbox": "milestone_outbox.json",
+    "delivery_receipt": "milestone_delivery.json",
+    "ack_command": "ensure_fit31_negative_running.py --ack-milestones N",
+    "delivery_rule": "External automation sends a pending user notification first, then acknowledges the reached multiple of ten; scripts do not claim to send messages themselves."
+  },
+  "test_evidence": {
+    "path": "audit/supervision_contract_tests.json",
+    "sha256": "a1e6ae7910f26b3dae9eb4eb782fd018f60698eb3d550353bd274b4bfaf930c3",
+    "status": "PASS",
+    "isolated_tests_passed": 11,
+    "forced_stale_ticker_pause_test_included": true,
+    "independent_test_rerun_by_reviewer": false
+  },
+  "external_integration_dependency": {
+    "publisher_verification_route": "--verify-completed",
+    "publisher_finalization_flag": "finalization_verified=true only after final1200 validation",
+    "owner": "fit31_publish",
+    "must_be_present_and_frozen_before_operational_pin": "true",
+    "implementation_reviewed_by_this_report": false,
+    "if_absent_or_failed": "Recovery fails closed and does not claim completion"
+  }
+}

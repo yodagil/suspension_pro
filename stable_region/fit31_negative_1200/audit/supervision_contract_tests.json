@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-12-16T11:17:51.329518+00:00",
+  "isolated_tests_passed": 11,
+  "tests_command": "python /workspace/work/fit31_negative_1200/tests/test_supervision.py",
+  "compilation": "py_compile PASS",
+  "heavy_integrations_started_by_batch_agent": 0,
+  "source_files": [
+    {
+      "path": "/workspace/work/fit31_negative_1200/code/run_fit31_batch.py",
+      "sha256": "ed7815a79fbc7c65b5c1877ac4b124c3fae577239c8bf73e16195e625b99effb"
+    },
+    {
+      "path": "/workspace/work/fit31_negative_1200/ensure_fit31_negative_running.py",
+      "sha256": "a91c0dca9bbf95442292f15b897871e739f2151467aac8e5ff86957d0cd51943"
+    },
+    {
+      "path": "/workspace/work/fit31_negative_1200/code/fit31_prepare_context.m",
+      "sha256": "fb7875b9a1c42c45383eaaf3f1c2c82c64bf488693231631fe710dc300c7b627"
+    },
+    {
+      "path": "/workspace/work/fit31_negative_1200/code/fit31_run_case.m",
+      "sha256": "35b536695fdf6fd7fba899a19a7af23fe36ad60bc0fbd05e1206f8c06baa6bc4"
+    },
+    {
+      "path": "/workspace/work/fit31_negative_1200/code/fit31_plan.py",
+      "sha256": "bef772b6f6c81875661152dc0a80b75b98c41ba02f6039a2b084832bb5612a08"
+    },
+    {
+      "path": "/workspace/work/fit31_negative_1200/tests/test_supervision.py",
+      "sha256": "5faa4c874f768c98f4e39c0dcad291d45be4913973e4c4462d05041fecf988a8"
+    }
+  ],
+  "coverage": [
+    "frozen operational source tamper",
+    "current auditor MAT PNG sidecar binding",
+    "native signature errors block",
+    "numerical failure remains failure",
+    "actual PID inspection",
+    "duplicate resource lock preserved",
+    "explicit stop",
+    "every reached ten-count milestone",
+    "exclude failed and unrendered counts",
+    "ticker cannot overwrite paused state"
+  ],
+  "production_first_case_audit": "Handled independently by root and artifact/science agents"
+}

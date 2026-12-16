@@ -1,0 +1,221 @@
+{
+  "status": "PASS",
+  "scope": "independent static-MF H and center-H parity against all 35 archived cases; no vehicle integrations",
+  "cases": 35,
+  "checked_points_per_case": 14581,
+  "total_compared_bits": 510335,
+  "results": [
+    {
+      "tag": "C1_m005",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 588
+    },
+    {
+      "tag": "C1_m010",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 588
+    },
+    {
+      "tag": "C1_m015",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 586
+    },
+    {
+      "tag": "C1_m020",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 586
+    },
+    {
+      "tag": "C1_m025",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 581
+    },
+    {
+      "tag": "C1_m030",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 581
+    },
+    {
+      "tag": "C1_m035",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 580
+    },
+    {
+      "tag": "C2_m005",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 518
+    },
+    {
+      "tag": "C2_m010",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 520
+    },
+    {
+      "tag": "C2_m015",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 514
+    },
+    {
+      "tag": "C2_m020",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 519
+    },
+    {
+      "tag": "C2_m025",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 515
+    },
+    {
+      "tag": "C2_m030",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 515
+    },
+    {
+      "tag": "C2_m035",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 515
+    },
+    {
+      "tag": "C3_m005",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 378
+    },
+    {
+      "tag": "C3_m010",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 376
+    },
+    {
+      "tag": "C3_m015",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 385
+    },
+    {
+      "tag": "C3_m020",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 382
+    },
+    {
+      "tag": "C3_m025",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 380
+    },
+    {
+      "tag": "C3_m030",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 375
+    },
+    {
+      "tag": "C3_m035",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 372
+    },
+    {
+      "tag": "C4_m005",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 548
+    },
+    {
+      "tag": "C4_m010",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 549
+    },
+    {
+      "tag": "C4_m015",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 546
+    },
+    {
+      "tag": "C4_m020",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 545
+    },
+    {
+      "tag": "C4_m025",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 547
+    },
+    {
+      "tag": "C4_m030",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 543
+    },
+    {
+      "tag": "C4_m035",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 541
+    },
+    {
+      "tag": "C5_m005",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 411
+    },
+    {
+      "tag": "C5_m010",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 410
+    },
+    {
+      "tag": "C5_m015",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 410
+    },
+    {
+      "tag": "C5_m020",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 411
+    },
+    {
+      "tag": "C5_m025",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 412
+    },
+    {
+      "tag": "C5_m030",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 408
+    },
+    {
+      "tag": "C5_m035",
+      "H_disagreement": 0,
+      "center_H_disagreement": 0,
+      "H_nodes": 407
+    }
+  ],
+  "artifact_source_sha256": "16bfbbbbd668e71965dacae40d6aa2e79786823a209027f26714a679a4c3bd08",
+  "recorded_at_utc": "2026-12-16T11:11:11.927160+00:00"
+}

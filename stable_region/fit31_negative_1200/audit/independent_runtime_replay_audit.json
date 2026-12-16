@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-12-16T10:55:54.505025+00:00",
+  "scope": "Independent readback of actual Linux replay MAT/CSV versus supplied Windows evidence; no new integration",
+  "predefined_region_and_step_scaled_tolerance": 1e-07,
+  "fresh_trim_scaled_tolerance": 1e-06,
+  "initial_lift_absolute_tolerance": 1e-12,
+  "physics_sources_byte_identical_to_package": true,
+  "source_checks": [
+    {
+      "path": "HMC_FullCar_Revised.m",
+      "sha256": "3eb2d3c387a09d9cfff6f5129c35cefa80d6fda883ac072ca348d42c7c178166"
+    },
+    {
+      "path": "hmc_native_run.m",
+      "sha256": "2b2a535f0f057426f251312f9695a5b1772487f63fff834a5229268270519ab4"
+    },
+    {
+      "path": "tire_fields.inc",
+      "sha256": "5369757e197fa34bee547bffa1641cf7157607c73ac21b3892f468ccfa323651"
+    },
+    {
+      "path": "hmc_mex.cpp",
+      "sha256": "35441dad8d4e2dffe91e103b981aecc1891a089f7200c2bd07745b5bda86482f"
+    },
+    {
+      "path": "hmc_apply_calibration.m",
+      "sha256": "a4dc652de68dcd5c46347d45f613156a60279b9ee5244c5fffeb2b01c0bf38b1"
+    },
+    {
+      "path": "calibration_active.json",
+      "sha256": "1e3ac432f56c023f69be9b046bcecf9805212922827dd750026e4984204b6913"
+    },
+    {
+      "path": "hmc_native.cpp",
+      "sha256": "f80c0cd116a67c173cd9b5f0a3b52780f0ed1e5498edeb132eada4a2a41d3dc9"
+    },
+    {
+      "path": "stable_region/code/stable_region_sha256.m",
+      "sha256": "bf3b6fc00e1594ff860b8939ee448ae05e004c5f20bbc696b209de726636e11a"
+    },
+    {
+      "path": "stable_region/code/reference_handling.m",
+      "sha256": "88faddf69c816300e65314fc93ed92f1f46c040be00fbd04cfd53bd3982b438f"
+    },
+    {
+      "path": "stable_region/code/hmc_region_mex.cpp",
+      "sha256": "f1296e265e9cb0d92eedbde861bfde9690a3d68db17a0ba8a240c51c1b4aed61"
+    }
+  ],
+  "native_binary_sha256": "1ac6381878f068348b6eac87b6d0ecf104af4aa605e3f7bedd954c2bc030079f",
+  "region_binary_sha256": "828bd194255d44e6401451082def6f1a9cf7fbb6eb5463ceebd0469edc3a1f0e",
+  "region_replays": [
+    {
+      "case": "C1_m005",
+      "probe_file_sha256": "08472460d2edef6c6c22de21207d08067f0f45f19178347dfd254671f321711a",
+      "checkpoint_sha256": "4d481add0f248ca7db1b84ba02478194f1a78bdfcd464399a1859d3f656fd35f",
+      "pick_1based": [
+        1,
+        50,
+        128
+      ],
+      "numeric_fields_compared": 41,
+      "maximum_scaled_error": 2.84203477054095e-14,
+      "maximum_absolute_error": 2.842170943040401e-14,
+      "lift_absolute_error": 0.0,
+      "fresh_trim_abs_error": 2.1316282072803006e-14,
+      "fresh_trim_scaled_error": 1.89252750314181e-15,
+      "masks_identical": true
+    },
+    {
+      "case": "C3_m035",
+      "probe_file_sha256": "e871948db2aa55cd461b2012e4892ff30a1c35a1aa49c67263e9be1e1f5568ea",
+      "checkpoint_sha256": "483edd974bfb695fc34c01a7fce2cb698be6eb985107670e0182e497f181a59f",
+      "pick_1based": [
+        1,
+        84,
+        87
+      ],
+      "numeric_fields_compared": 41,
+      "maximum_scaled_error": 5.679669129902049e-14,
+      "maximum_absolute_error": 5.684341886080802e-14,
+      "lift_absolute_error": 0.0,
+      "fresh_trim_abs_error": 1.5898393712632242e-13,
+      "fresh_trim_scaled_error": 9.942269972100277e-14,
+      "masks_identical": true
+    },
+    {
+      "case": "C5_m025",
+      "probe_file_sha256": "bd3b8f10340395eb5dfc65d590af7f5e4898ef9a1dcb8ced97c69a46b657508f",
+      "checkpoint_sha256": "44b2012a94d54f1fe3d009884d2ffb5174c1cbbe496c41e084651420262290c6",
+      "pick_1based": [
+        1,
+        86,
+        122
+      ],
+      "numeric_fields_compared": 41,
+      "maximum_scaled_error": 3.330414733029412e-14,
+      "maximum_absolute_error": 9.094947017729282e-13,
+      "lift_absolute_error": 0.0,
+      "fresh_trim_abs_error": 4.440892098500626e-16,
+      "fresh_trim_scaled_error": 9.756657735308575e-17,
+      "masks_identical": true
+    }
+  ],
+  "step_replays": [
+    {
+      "case": "C1_m035",
+      "rows": 2401,
+      "columns": 10,
+      "reference_sha256": "4824c8fc245e87bfc99334e85900e5591795128227ba187d522fe4ed776d8ffc",
+      "new_sha256": "72e0a2df37b7df764f21c756c94f7a109940724e0191da47092de1e35772ef8f",
+      "maximum_absolute_error": 8.526512829121202e-14,
+      "maximum_scaled_error": 1.282232117800583e-14
+    },
+    {
+      "case": "C3_m015",
+      "rows": 2401,
+      "columns": 10,
+      "reference_sha256": "2e75bf30814f07890cad44d133ce7f3aef0c9f13d7b633b469cf3f2a537019fa",
+      "new_sha256": "217e324bfadc27056e8abba4d5e051363f381bb47cf2741f8b9e528b3a1e17e7",
+      "maximum_absolute_error": 7.105427357601002e-14,
+      "maximum_scaled_error": 1.0048713925984144e-14
+    }
+  ],
+  "zero_degree_sweep_cases": 0,
+  "internal_zero_trim_used_only_for_step_replay": true,
+  "notes": [
+    "Nine probe points are a small cross-platform reproducibility check, not a full-grid replay of all 35 archived cases or a new CarSim run.",
+    "DLL/MEX binary hashes differ across Windows and Linux; compiled source bytes match exactly."
+  ]
+}

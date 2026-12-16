@@ -1,0 +1,115 @@
+{
+  "schema": "FIT31_BATCH_SCIENCE_REVIEW_V1",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-16T11:11:12.427090+00:00",
+  "reviewed_file_snapshots": [
+    {
+      "path": "code/fit31_plan.py",
+      "sha256": "bef772b6f6c81875661152dc0a80b75b98c41ba02f6039a2b084832bb5612a08"
+    },
+    {
+      "path": "code/fit31_prepare_context.m",
+      "sha256": "fb7875b9a1c42c45383eaaf3f1c2c82c64bf488693231631fe710dc300c7b627"
+    },
+    {
+      "path": "code/fit31_run_case.m",
+      "sha256": "35b536695fdf6fd7fba899a19a7af23fe36ad60bc0fbd05e1206f8c06baa6bc4"
+    },
+    {
+      "path": "code/run_fit31_batch.py",
+      "sha256": "2d9026f9ff921a1bd23841111183d3153e44797804befa5ef5097979bc6e3845"
+    },
+    {
+      "path": "artifacts_code/fit31_artifacts.py",
+      "sha256": "16bfbbbbd668e71965dacae40d6aa2e79786823a209027f26714a679a4c3bd08"
+    }
+  ],
+  "batch_signature": "01ff397c5bf2d98f251e7562506fa60129fff76eebc0294ea9964e863660ced4",
+  "all_configured_source_runtime_compute_hashes_match": true,
+  "case_index_sha256_matches": true,
+  "review_scope": "Read-only static policy/code review plus first fresh case post-run audit. Not proof that all 1200 have completed.",
+  "condition_table": {
+    "cases": 1200,
+    "unique_cartesian_conditions": 1200,
+    "zero_or_positive_cases": 0,
+    "per_wear_case": 240,
+    "archived_comparison_conditions": 35,
+    "conditions_without_archived_carsim_reference": 1165
+  },
+  "canonical_model": {
+    "fixed_D_sha256": "9153538599aaa25dbedbef6cb8d1e3c1fc09f33bb34a33656c5836563f6e6f20",
+    "command_multiplier": 1.001652002400388,
+    "old_A_model_substituted": false,
+    "recalibration_reapplied": false,
+    "own_fresh_34state_trim_per_condition": true,
+    "archived_trim_seed_removed_for_new_operating_conditions": true
+  },
+  "static_reference": {
+    "family": "Archived frozen external static-MF constants per wear",
+    "D_reconstruction_for_reference": false,
+    "angle": "Own actual mean front-wheel trim steering",
+    "condition_updates": [
+      "ux",
+      "mu",
+      "wear metadata",
+      "mu_scale_x=mu/0.9",
+      "mu_scale_y=mu/0.9",
+      "delta",
+      "cdelta",
+      "sdelta"
+    ],
+    "archived_tag_exact_grid_axes": true,
+    "other_case_exact_grid_source": "C1_m005 archived native double axes"
+  },
+  "classification": {
+    "horizons_s": [
+      5,
+      10
+    ],
+    "dt_s": 0.0005,
+    "observation_dt_s": 0.001,
+    "terminal_window_s": 1,
+    "terminal_window_inclusive_start": true,
+    "terminal_tolerance": [
+      0.1,
+      0.005,
+      0.2,
+      0.2,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "main_requires_ay": false,
+    "centers_candidates": "Union of both-horizon four-vertex masks AND center H",
+    "cell_acceptance": "Per-horizon four accepted vertices AND separately integrated accepted center",
+    "known_empty": "Usable converged own trim outside H, or empty H grid; original necessary-condition policy",
+    "numerical_exceptions_or_nonfinite_state": "Failed, never silently treated as empty"
+  },
+  "artifacts": {
+    "independent_numpy_static_H_formula_matches_original": true,
+    "actual_c_operating_fields_checked": true,
+    "both_horizon_saved_metrics_checked": true,
+    "grid_LUT_preserves_per_case_double_axes": true,
+    "MAT_checkpoint_context_and_image_hashes_bound": true,
+    "outside_H_claim": "Untested, not demonstrated unstable",
+    "invariant_certificate_claim": false
+  },
+  "controller": {
+    "strict_archived35_priority": true,
+    "fresh_hash_bound_archived_CarSim_pair_scores_required_before_other1165": true,
+    "per_horizon_IoU_threshold": 0.98,
+    "source_signature_mismatch_blocks": true,
+    "checkpoint_signature_mismatch_blocks": true,
+    "numerical_failures_recorded_separately": true,
+    "inherited_worker_resource_and_lifetime_locks": true,
+    "intentional_stops_respected": true,
+    "all_1200_completion_or_remote_publication_verified_in_this_review": false
+  },
+  "evidence": {
+    "frozen_contexts_policy_audit.json": "dfd18a75a193ffa9f3d353c20f60794ef6aee0b3799e498e97422af65eaa8a58",
+    "independent_archived_mask_iou_audit.json": "5c2fe7bd6d1c49dbd5d2fdd3d4d10df2a7ae4bd457d3278de7a05622c5d17389",
+    "independent_runtime_replay_audit.json": "71f0cf5b1b23099515e59930a805d8c76e42f910394c50ab0a567de5f5b3f5a1",
+    "negative_condition_table_audit.json": "04678e1526392646d9ee36e9557a36f13456360caa1f9670641e4fcea0dbd0e9",
+    "first_fresh_full_grid_audit.json": "1a6ef4901e6b3e53e111e816e763588064f900e20d7a1bf2821458ae0324b341"
+  }
+}

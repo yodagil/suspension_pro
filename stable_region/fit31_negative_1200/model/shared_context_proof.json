@@ -1,0 +1,8 @@
+{
+  "shared_model_sha256": "9153538599aaa25dbedbef6cb8d1e3c1fc09f33bb34a33656c5836563f6e6f20",
+  "calibrated_contexts_sha256": "7ebe6b098fb00a7b6df95c96cd171d854bf8027fccc5c676fc3c02fa5d94e2fb",
+  "region_mex_sha256": "d18165b6644d0cecc8cd98918bd2e6a9c20c90bb30da70127ace937013726b4f",
+  "native_rhs_mex_sha256": "1eb7dc62f9e5156176f086cf88ca276a9aaa44d9aa4edfbb45cf39d9fb4c2575",
+  "contexts_verified": 35,
+  "axes": "Native CarSim stored floating-point vertices and derived cell centers"
+}

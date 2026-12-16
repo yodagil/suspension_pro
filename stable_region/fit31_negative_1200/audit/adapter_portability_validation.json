@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "scope": "runtime_metadata_and_path_selection_only",
+  "numeric_integration_executed": false,
+  "published_fixture_binaries": "Copied byte-identical already validated Linux MEX; no rebuild",
+  "legacy_default_layout": "archived_job",
+  "published_explicit_layout": "published",
+  "legacy_explicit_layout": "archived_job",
+  "published_json_layout": "published",
+  "published_default_layout": "published",
+  "canonical_D_identical": true,
+  "command_multiplier_identical": true,
+  "binary_bytes_identical": true,
+  "frozen_D_sha256": "9153538599aaa25dbedbef6cb8d1e3c1fc09f33bb34a33656c5836563f6e6f20",
+  "native_mex_sha256": "1ac6381878f068348b6eac87b6d0ecf104af4aa605e3f7bedd954c2bc030079f",
+  "region_mex_sha256": "828bd194255d44e6401451082def6f1a9cf7fbb6eb5463ceebd0469edc3a1f0e",
+  "published_base": "/workspace/work/fit31_negative_1200/runtime/portable_layout_test/published",
+  "published_kernel": "/workspace/work/fit31_negative_1200/runtime/portable_layout_test/published/model/kernel",
+  "published_model_directory": "/workspace/work/fit31_negative_1200/runtime/portable_layout_test/published/model",
+  "recorded_at_utc": "2026-12-16T11:03:25.736689+00:00",
+  "adapter_sources": {
+    "fit31_runtime_init.m": "fb022284b724e810bf5473a097d69fcd0c1bf70966d46bc0cb23f22bef4fab91",
+    "fit31_step_numeric.m": "5aeeb565a3079ff3fd0be3490884e18625e97baa2047d6867ace44b48a43256e",
+    "build_fit31_octave.sh": "d0690e3fd419b9ccad5428121df27d54f801f0082ab56cc4e9559092c4f411aa",
+    "portable_layout_test/test_runtime_metadata.m": "3e676cc33e96138a8a2220f6ced7c76dbd5b109b4d02264ee07f8e6caf08495b"
+  },
+  "portable_build_script_syntax": "PASS (bash -n)",
+  "portable_build_source_checks": {
+    "archived_job": {
+      "status": "PASS",
+      "files": 13,
+      "report_sha256": "0c9bbd7df001f634047b85def0babd6086540415700561ef82ffb35e844499a1"
+    },
+    "published": {
+      "status": "PASS",
+      "files": 13,
+      "report_sha256": "7cb276d795b1ed78f452dffb7b8f95d3eb5d2dea8b76fcdc867f45f87d5d9214"
+    }
+  },
+  "portable_recipe_actual_compile_rerun": false,
+  "kernel_binaries_rebuilt_or_changed": false
+}

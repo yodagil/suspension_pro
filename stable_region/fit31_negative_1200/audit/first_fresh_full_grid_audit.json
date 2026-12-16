@@ -1,0 +1,74 @@
+{
+  "schema": "FIT31_FIRST_FRESH_FULL_GRID_INDEPENDENT_AUDIT_V1",
+  "status": "PASS",
+  "checked_at_utc": "2026-12-16T11:07:55.186315+00:00",
+  "job_id": 89,
+  "tag": "C1_m005",
+  "operating_condition": {
+    "wear": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "speed_kmh": 70,
+    "mu": 0.6,
+    "command_steer_deg": -0.5
+  },
+  "fresh_linux_mat_sha256": "f05eefc0c9b505fca7613dce77a8dc23d54edca8d2e08fedb12cb86789854274",
+  "archived_windows_fit31_mat_sha256": "e1a56b154199e42efa52597992a05628b0ca26dadc32295d367c720666825942",
+  "archived_carsim_mat_sha256": "29757ce61a9ddf38c5a2c8afa326c95eb57b65963266333fbdf119cb68130e6b",
+  "all_grid_axes_bit_identical": true,
+  "new_linux_vs_archived_windows_masks": {
+    "H": {
+      "shape": [
+        61,
+        121
+      ],
+      "differing_bits": 0
+    },
+    "final": {
+      "shape": [
+        61,
+        121,
+        2
+      ],
+      "differing_bits": 0
+    },
+    "centers_H": {
+      "shape": [
+        60,
+        120
+      ],
+      "differing_bits": 0
+    },
+    "centers_final": {
+      "shape": [
+        60,
+        120,
+        2
+      ],
+      "differing_bits": 0
+    },
+    "cells5": {
+      "shape": [
+        60,
+        120
+      ],
+      "differing_bits": 0
+    },
+    "cells10": {
+      "shape": [
+        60,
+        120
+      ],
+      "differing_bits": 0
+    }
+  },
+  "fresh_cold_trim_max_scaled_error": 1.89252750314181e-15,
+  "actual_fresh_carsim_iou_5s": 0.9974160206718345,
+  "actual_fresh_carsim_iou_10s": 0.9974160206718345,
+  "carsim_execution_in_this_batch": false,
+  "full_grid_case_replays_in_this_audit": 1,
+  "scope_limit": "Only this fresh full-grid model result was independently checked; no new CarSim process and no full 1200 completion claim."
+}

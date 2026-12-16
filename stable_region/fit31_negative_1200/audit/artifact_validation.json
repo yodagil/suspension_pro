@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-12-16T11:11:11.927160+00:00",
+  "scope": "artifact integrity/geometry unit verification from archived records, no new vehicle integrations",
+  "unittest_cases": 13,
+  "last_unittest_elapsed_seconds": 2.574,
+  "exit_code": 0,
+  "independent_H_cases": 35,
+  "independent_H_and_center_bits": 510335,
+  "actual_new_batch_cases_counted": 0,
+  "temporary_schema_fixtures_removed": true,
+  "full_1200_finalization_executed": false,
+  "exact_per_case_LUT_axes_preserved": true,
+  "independent_science_review": "PASS",
+  "source_sha256": {
+    "fit31_artifacts.py": "16bfbbbbd668e71965dacae40d6aa2e79786823a209027f26714a679a4c3bd08",
+    "tests/test_fit31_artifacts.py": "1a29dbffd4df5d19939c88f9abc8cc05ba270f7f7ae46968a7df9003f41ec427"
+  }
+}
