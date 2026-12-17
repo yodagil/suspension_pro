@@ -2,7 +2,7 @@
   "actual_carsim_execution": false,
   "batch_signature": "01ff397c5bf2d98f251e7562506fa60129fff76eebc0294ea9964e863660ced4",
   "case_index_sha256": "7eed08b1fe4a6e096d99030d04b99472a86da25f08c4b94760eede27fc8fb9ae",
-  "completed": 233,
+  "completed": 234,
   "empty": 31,
   "frozen_shared_model_sha256": "9153538599aaa25dbedbef6cb8d1e3c1fc09f33bb34a33656c5836563f6e6f20",
   "horizons_s": [
@@ -17,10 +17,10 @@
   "model_id": "fit_31",
   "native_binary_sha256": "828bd194255d44e6401451082def6f1a9cf7fbb6eb5463ceebd0469edc3a1f0e",
   "package_archive_sha256": "dba8690a0ecd298c863b62c680e0c8a1503d45d5a54f326c47e5cb30498a2c8b",
-  "remaining": 367,
+  "remaining": 366,
   "schema": "fit31_jobs_0601_1200_progress_v1",
   "seed_commit": "65a83146ffeccb4f1ba14affd040a1a46d5c5fab",
-  "success": 202,
+  "success": 203,
   "total": 600,
   "verified_job_ids": [
     601,
@@ -249,6 +249,7 @@
     824,
     825,
     826,
+    827,
     1049,
     1050,
     1051,
@@ -257,6 +258,6 @@
     1054,
     1055
   ],
-  "verified_rows_sha256": "bb34a365465414107af7161140cebce2a5e444db7a658bec54da218d6fc27b6c",
+  "verified_rows_sha256": "c29f154c0deebeb52de7694033fc3dc8cfb7a615f0d8687f234ea63fb8b5caba",
   "zero_steer_cases": 0
 }
