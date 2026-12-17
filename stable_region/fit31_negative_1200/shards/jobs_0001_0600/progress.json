@@ -3,11 +3,11 @@
   "range_start": 1,
   "range_end": 600,
   "total": 600,
-  "completed": 345,
+  "completed": 346,
   "failed": 0,
-  "remaining": 255,
-  "whole_completed_observed": 359,
-  "updated_at_utc": "2026-12-17T22:15:00.585600+00:00",
+  "remaining": 254,
+  "whole_completed_observed": 360,
+  "updated_at_utc": "2026-12-17T22:20:30.198986+00:00",
   "batch_signature": "01ff397c5bf2d98f251e7562506fa60129fff76eebc0294ea9964e863660ced4",
   "status": "in_progress"
 }
