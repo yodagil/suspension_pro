@@ -1,0 +1,33 @@
+{
+  "schema": "fit31_scope_assignment_v1",
+  "scope": "fit31_negative_first600",
+  "range_start": 1,
+  "range_end": 600,
+  "total": 600,
+  "status": "running",
+  "batch_signature": "01ff397c5bf2d98f251e7562506fa60129fff76eebc0294ea9964e863660ced4",
+  "handoff_range": [
+    601,
+    1200
+  ],
+  "handoff_branch": "stable-region-fit31-negative-0601-1200",
+  "existing_other_range_results_preserved": [
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    1049,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1055
+  ],
+  "source_physics_and_original_inputs_unchanged": true,
+  "no_global1200_finalization_by_this_scope": true,
+  "updated_at_utc": "2026-12-17T11:39:50.564396+00:00"
+}
