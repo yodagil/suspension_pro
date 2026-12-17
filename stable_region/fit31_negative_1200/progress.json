@@ -1,15 +1,15 @@
 {
   "model_id": "fit_31",
-  "updated_at_utc": "2026-12-17T16:07:10.247934+00:00",
+  "updated_at_utc": "2026-12-17T16:09:59.168947+00:00",
   "total": 1200,
   "zero_steer_cases": 0,
-  "completed": 279,
-  "success": 263,
+  "completed": 280,
+  "success": 264,
   "empty": 16,
   "failed": 0,
-  "not_run": 921,
-  "artifacts_ready": 279,
-  "progress": "279/1200",
+  "not_run": 920,
+  "artifacts_ready": 280,
+  "progress": "280/1200",
   "status": "in_progress",
   "invalid_results": {},
   "archived_carsim_reference_scope_total": 35,
@@ -23,7 +23,7 @@
     {
       "tire_case": "C2",
       "total": 240,
-      "completed": 18
+      "completed": 19
     },
     {
       "tire_case": "C3",
