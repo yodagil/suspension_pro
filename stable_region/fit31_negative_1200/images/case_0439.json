@@ -1,0 +1,21 @@
+{
+  "model_id": "fit_31",
+  "job_id": 439,
+  "source_mat_sha256": "9f2b82bcdbad33107b5671dfda7b89fbb414067d9883991c30e59dc4c95d0592",
+  "image_sha256": "789a875af65e6fdad203402976066f907d4c1c12f0fbb3fe376077bc2163e9ac",
+  "created_at_utc": "2026-12-18T09:46:16.146568+00:00",
+  "horizons_s": [
+    5,
+    10
+  ],
+  "fixed_axes": [
+    -3,
+    3,
+    -1.5,
+    1.5
+  ],
+  "reference_mode": "shared_physical_model_own_actual_trim",
+  "geometry": "exact exposed edges of accepted cell unions; four vertices AND actual integrated center",
+  "carsim_comparison_status": "no_actual_carsim_reference",
+  "carsim_reference_available_in_archive": false
+}
