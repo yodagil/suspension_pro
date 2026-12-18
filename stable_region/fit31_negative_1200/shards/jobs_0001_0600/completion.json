@@ -1,0 +1,14 @@
+{
+  "schema": "fit31_first600_scope_completion_v1",
+  "scope": "fit31_negative_first600",
+  "status": "local_scope_complete",
+  "range_start": 1,
+  "range_end": 600,
+  "completed": 600,
+  "total": 600,
+  "zero_steer_cases": 0,
+  "batch_signature": "01ff397c5bf2d98f251e7562506fa60129fff76eebc0294ea9964e863660ced4",
+  "manifest_sha256": "2090e79a85e8bcc56ac266f4014a2436db24f3314471596f4ac07dfe8cf64815",
+  "artifact_count": 1800,
+  "no_global_finalization_performed": true
+}
