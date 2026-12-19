@@ -1,0 +1,24 @@
+{
+  "actual_carsim_execution": false,
+  "batch_signature": "01ff397c5bf2d98f251e7562506fa60129fff76eebc0294ea9964e863660ced4",
+  "completed": 600,
+  "empty": 54,
+  "failed": 0,
+  "frozen_shared_model_sha256": "9153538599aaa25dbedbef6cb8d1e3c1fc09f33bb34a33656c5836563f6e6f20",
+  "full_1200_completion_claimed": false,
+  "job_id_range": [
+    601,
+    1200
+  ],
+  "model_id": "fit_31",
+  "native_binary_sha256": "828bd194255d44e6401451082def6f1a9cf7fbb6eb5463ceebd0469edc3a1f0e",
+  "package_archive_sha256": "dba8690a0ecd298c863b62c680e0c8a1503d45d5a54f326c47e5cb30498a2c8b",
+  "schema": "fit31_jobs_0601_1200_completion_v1",
+  "sha256": {
+    "shards/jobs_0601_1200/progress.json": "b5c3ff686f8b674728ac86edb4c44b958e19305b9da5954ae02ed555ae320d8e",
+    "shards/jobs_0601_1200/qc.json": "862eda0129218bff03ffe18a721410a6c60f8566802f30218f9f43c61fe3f808"
+  },
+  "status": "shard_verified",
+  "success": 546,
+  "total": 600
+}
